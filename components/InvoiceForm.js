@@ -169,7 +169,7 @@ const InvoiceForm = ({ onSubmit, initialData, onBack, hasPhoto }) => {
         {/* Frais de livraison seulement pour les livraisons */}
         {formData.saleType === 'delivery' && (
           <div className="form-group amount-input">
-            <label htmlFor="deliveryFee">Frais de livraison (FCFA) *</label>
+            <label htmlFor="deliveryFee">Frais de livraison (FCFA)</label>
             <input
               type="number"
               id="deliveryFee"
@@ -248,7 +248,7 @@ const InvoiceForm = ({ onSubmit, initialData, onBack, hasPhoto }) => {
         {/* Adresse seulement pour les livraisons */}
         {formData.saleType === 'delivery' && (
           <div className="form-group">
-            <label htmlFor="clientAddress">Adresse de livraison *</label>
+            <label htmlFor="clientAddress">Adresse de livraison </label>
             <textarea
               id="clientAddress"
               name="clientAddress"
